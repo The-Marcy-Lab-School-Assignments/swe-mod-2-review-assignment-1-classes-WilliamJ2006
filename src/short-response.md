@@ -15,12 +15,12 @@ For example, a `Song` and a `MediaItem` have an inheritance relationship because
 
 ### Response 1
 
-1. Your response...
-2. Your response...
-3. Your response...
-4. Your response...
-5. Your response...
-6. Your response...
+1. Composition because a `Car` has a `Engine`
+2. Inheritance because a `Dog` is a `Animal`
+3. Composition because a `Classroom` has multiple `Student` classes
+4. Inheritance because a `Rectangle` is a `Shape`
+5. Composition because a `Computer` has a `CPU`
+6. Inheritance because a `Manager` is a `Employee`
 
 ---
 
@@ -32,7 +32,9 @@ In your own words, explain what polymorphism means and why it is useful. Use the
 
 ### Response 2
 
-Your response...
+**Polymorphism** is to the same user interface in order to achieve a different result or form. It's useful because it allows you to reuse the interface throughout classes.
+
+It allows me to reuse the `play()` method, first created in the parent class `MediaItem`, later passed down to and overridden by the child classes for different but similar output forms.
 
 ---
 
@@ -46,6 +48,8 @@ b) Give an example of when you would want to use a static property or method ins
 
 ### Response 3
 
-a) Your response...
+a) Instance property is stored by the instance of a class when created and can only be accessed by that instance.
 
-b) Your response...
+Static property is a property held and sorted by the class itself. This allows it to be used as a tracker across multiple instances.
+
+b) To keep track of every instance by pushing each instance into a static array upon creation, or even keeping track of a total integer throughout every instance.
